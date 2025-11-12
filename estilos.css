@@ -1,0 +1,206 @@
+#tituloprincipal{
+    font-size: 50px;
+    color: #C6E5B1;
+    padding: 100px;
+    text-align: center;
+    text-shadow: 2px 2px gray;
+    font-family: 'Cocogoose';
+   
+    
+}
+#contenedorprincipal{ 
+    background-image: url(fondo.jpgj);
+    background-size: cover;            
+    background-position: center;      
+    background-repeat: no-repeat;      
+    border-top: 20px solid #C6E5B1;
+    border-bottom: 20px solid #C6E5B1;
+    border-left: 20px solid #C6E5B1;
+    border-right: 20px solid #C6E5B1;
+    padding: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 2px;
+    margin: 0;
+     height: 100vh; /* ocupa solo el alto de la pantalla */
+  overflow: auto; /* oculta lo que sobrepase */
+  margin-bottom: 0;
+}
+ 
+#logo{
+    text-align: center;
+}
+
+
+.menu{
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 60px; 
+    background-color: #C6E5B1;
+    padding: 15px;
+    border-radius: 20px;
+    font-family: 'Cocogoose';
+
+
+}
+
+
+.menu a:hover {
+    color: white; 
+}
+
+#redes{
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 60px; 
+    background-color: #C6E5B1;
+    border-radius: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 40px;
+  padding-bottom: 0;
+  overflow: hidden;
+  padding: 10px 0;
+  margin-bottom: 0;
+    
+
+}
+/*BLOG*/
+
+#menuu{
+    top: 0;        
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 60px; 
+    background-color: #C6E5B1;
+    padding: 10px;
+    border-radius: 20px;
+    font-family: 'Cocogoose';
+    margin: 40px;
+    width: 70%;
+    margin-left: 190px;
+    margin-right: 100px;
+}
+#blog1{
+    text-align: center;
+
+
+
+
+}
+.texto{
+    margin: 40px;
+    margin-left: 100px;
+    margin-right: 100px;
+    font-family: 'Cocogoose';
+
+
+}
+
+#imagen{
+    width: 50px;
+    height: 50px;
+    margin: 10px 170px;
+    position: static;
+ 
+    
+
+}
+
+#blog2{
+text-align: center;
+
+}
+
+.texto2{
+    margin: 670px;
+    margin-bottom: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    font-family: 'Cocogoose';
+
+}
+
+#imagen2{
+    margin-top: 10px;
+    width: 50px;
+    height: 50px;
+    margin: 10px 400px;
+    position: static;
+ 
+}
+
+/*galeria*/
+
+.galeria{
+ 
+    display: flex;
+    justify-items: center;
+    flex-direction: row;
+    padding: 30px;
+    display: flex;             /* 1. Habilita el modo Flexbox */
+  flex-wrap: wrap;           /* 2. Permite que los ítems salten a la siguiente línea */
+  justify-content: center;   /* 3. Centra las filas de ítems */
+  gap: 20px;                 /* 4. Espacio entre las imágenes (ajusta este valor) */
+  max-width: 1200px;         /* Ancho máximo de la galería para que quepan 3 */
+  margin: 50px auto;         /* Centra la galería completa en la página */
+    
+}
+
+.imagen{
+
+    justify-items: center;
+    display: flex;             /* 1. Habilita el modo Flexbox */
+  flex-wrap: wrap;           /* 2. Permite que los ítems salten a la siguiente línea */
+  justify-content: center;   /* 3. Centra las filas de ítems */
+  gap: 20px;                 /* 4. Espacio entre las imágenes (ajusta este valor) */
+  max-width: 1200px;         /* Ancho máximo de la galería para que quepan 3 */
+  margin: 50px auto;         /* Centra la galería completa en la página */
+
+}
+
+#video-responsivo{
+padding: 10px;
+position:relative;
+padding-bottom: 56.25%;
+height: 0;
+margin:10px;
+}
+iframe,video{
+position: absolute;
+top:0;
+left:0;
+width:100%;
+height: 100%;
+}
+.contenedore{
+    display: flex;
+}
+#table{
+      border-collapse: collapse;
+      width: 50%;
+     
+    }
+
+    th {
+      background-color: #4d693a;
+      color: white;
+    }
+
+    td, th {
+      border: 1px solid #4d693a;
+      padding: 8px;
+      text-align: left;
+    }
+
+    #google{
+    width: 80%;       /* ancho relativo */
+    height: 400px;    /* alto fijo */
+    margin: 20px auto; /* centrado */
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    }
+
